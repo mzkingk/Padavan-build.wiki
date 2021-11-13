@@ -7,3 +7,7 @@
 - 纯净版Padavan https://github.com/mzkingk/Padavan-build/releases/tag/AtuoBuild
 - ShellClash https://github.com/juewuy/ShellClash
 - 增强版clash https://github.com/mzkingk/clash/releases/tag/AtuoBuild
+
+
+自动构建  
+https://github.com/LetMeDecay/Padavan-build/blob/master/.github/workflows/build-padavan.yml
