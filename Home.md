@@ -10,7 +10,7 @@ TNAME=RM2100
 0xc00000这是16进制表示的12582912，修改点主要是两个  
 - CONFIG_MTD_STORE_PART_SIZ的值(如0x0400000)替换成16进制表示的新大小(0xc00000)  
 - size_etc的值(6M)替换成10进制表示的新空间值(12M)，比如6M、8M、12M，合适值就行，之前默认的6M有点太小  
-
+进制转换在线网站https://www.sojson.com/hexconvert/16to10.html
 12M
 ```
 sed -i '/CONFIG_MTD_STORE_PART_SIZ/s/0x0400000/0xc00000/g' /opt/rt-n56u/trunk/configs/boards/$TNAME/kernel-3.4.x-5.0.config
