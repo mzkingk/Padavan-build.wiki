@@ -43,6 +43,10 @@ $TNAME也可以替换成hanwckf Padavan固件中已有的路由器编号
 ```
 vim /opt/rt-n56u/trunk/user/www/n56u_ribbon_fixed/state.js
 ```
+# 修改路由后台地址管理员密码等
+```
+/opt/rt-n56u/trunk/user/shared/defaults.h
+```
 
 # 相关地址
 - 纯净版Padavan https://github.com/mzkingk/Padavan-build/releases/tag/AtuoBuild
